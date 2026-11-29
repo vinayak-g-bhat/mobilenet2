@@ -4,6 +4,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from torch import Tensor
+from residual import InvertedResidual, _make_divisible, Conv2dNormActivation
 
 class MobileNetV2(nn.Module):
     def __init__(
